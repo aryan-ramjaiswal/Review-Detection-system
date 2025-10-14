@@ -15,7 +15,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4 text-white">Project Details</h3>
             <div className="text-gray-400 text-sm space-y-1">
-              <p>Student: []</p>
+              <p>Student: [ Farheen Gulam]</p>
               <p>Course: [AIML, Soft Computing & Cyber Security]</p>
               <p>Institution: [SJCEM CAP STONE PROJECT]</p>
               <p>Year: 2025</p>
@@ -23,7 +23,7 @@ const Footer = () => {
           </div>
         </div>
         <div className="border-t border-gray-800 mt-8 pt-4 text-center text-gray-500 text-sm">
-          <p>&copy; 2025 ReviewGuard AI. Academic Project. All rights reserved </p>
+          <p>&copy; 2025 ReviewGuard AI. Academic Project. All rights reserved with  Farheen Gulam </p>
         </div>
       </div>
     </footer>
